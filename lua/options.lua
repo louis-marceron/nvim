@@ -63,9 +63,6 @@ vim.o.scrolloff = 10
 -- See `:help 'confirm'`
 vim.o.confirm = true
 
--- Relative line number inside file explorer
-vim.g.netrw_bufsettings = 'noma nomod nu rnu nobl nowrap ro'
-
 -- Add a line length marker
 vim.o.colorcolumn = '80'
 
